@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GARRETTROCKS</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      border-bottom: 1px solid #222;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 4px;
+    }
+
+    header p {
+      color: #aaa;
+      margin-top: 10px;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+      border-bottom: 1px solid #222;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+
+    nav a:hover {
+      color: #aaa;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      border-left: 4px solid #fff;
+      padding-left: 15px;
+    }
+
+    .music-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .music-links a {
+      border: 1px solid #333;
+      padding: 15px 25px;
+      text-decoration: none;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    .music-links a:hover {
+      background: #111;
+    }
+
+    .store-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .item {
+      border: 1px solid #222;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .item .image {
+      background: #111;
+      height: 200px;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #555;
+      font-size: 0.9rem;
+    }
+
+    .item h3 {
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    .item p {
+      color: #aaa;
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+    }
+
+    .item button {
+      background: none;
+      border: 1px solid #fff;
+      color: #fff;
+      padding: 10px 20px;
+      cursor: pointer;
+      letter-spacing: 1px;
+    }
+
+    .item button:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid #222;
+      color: #666;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>GARRETTROCKS</h1>
+    <p>Streetwear • Music • Culture</p>
+  </header>
+
+  <nav>
+    <a href="#music">Music</a>
+    <a href="#store">Store</a>
+    <a href="#clothing">Clothing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="music">
+    <h2>Music</h2>
+    <p style="margin-bottom:20px;color:#aaa;">
+      Listen to GARRETTROCKS on all platforms.
+    </p>
+
+    <div class="music-links">
+      <a href="#">Apple Music (Placeholder)</a>
+      <a href="#">Spotify (Placeholder)</a>
+      <a href="#">SoundCloud (Placeholder)</a>
+      <a href="#">YouTube (Placeholder)</a>
+    </div>
+  </section>
+
+  <section id="store">
+    <h2>Music Store</h2>
+
+    <div class="store-grid">
+      <div class="item">
+        <div class="image">Album Art</div>
+        <h3>CD Album</h3>
+        <p>Physical CD – Placeholder</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <div class="image">Album Art</div>
+        <h3>Vinyl Record</h3>
+        <p>Limited Vinyl – Placeholder</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <div class="image">Cover</div>
+        <h3>Digital Download</h3>
+        <p>MP3 / WAV – Placeholder</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="clothing">
+    <h2>Clothing</h2>
+
+    <div class="store-grid">
+      <div class="item">
+        <div class="image">T-Shirt</div>
+        <h3>GARRETTROCKS Tee</h3>
+        <p>Streetwear Shirt – Placeholder</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <div class="image">Hoodie</div>
+        <h3>Black Hoodie</h3>
+        <p>Heavyweight Hoodie – Placeholder</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="item">
+        <div class="image">Hat</div>
+        <h3>Logo Hat</h3>
+        <p>Snapback / Beanie – Placeholder</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact / Social</h2>
+    <p style="color:#aaa;">
+      Email, socials, booking, and links coming soon.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 GARRETTROCKS — All Rights Reserved
+  </footer>
+
+</body>
+</html>
